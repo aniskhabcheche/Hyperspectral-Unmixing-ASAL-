@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+networkx
+scikit-learn
+cvxopt
+torch
+torch-geometric
+jupyter
